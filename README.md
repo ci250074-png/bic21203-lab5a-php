@@ -1,6 +1,6 @@
 # BIC21203 Lab 5a: Server-Side Scripting (PHP)
 
-This repository contains the PHP source code solutions for **Lab #5a** (Web Development - BIC21203).
+This repository contains the PHP source code solutions for **Lab 5a** (Web Development - BIC21203).
 
 ## Files Included
 
